@@ -1,4 +1,4 @@
-/* Apache-2.0 generated KD28 fast synthetic SRAM timing view. */
+/* LicenseRef-MITNC-1.0 generated KD28 fast synthetic SRAM timing view. */
 library (kd28_sram_fast) {
   delay_model : table_lookup;
   time_unit : "1ns";

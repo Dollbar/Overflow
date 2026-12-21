@@ -1,4 +1,4 @@
-/* Apache-2.0 synthetic slow scenario for front-end STA plumbing; not a physical PVT corner. */
+/* LicenseRef-MITNC-1.0 synthetic slow scenario for front-end STA plumbing; not a physical PVT corner. */
 library (overflow_hbm_serdes_abstract_slow) {
   delay_model : table_lookup;
   time_unit : "1ns";

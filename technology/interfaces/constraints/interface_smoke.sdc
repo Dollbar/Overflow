@@ -1,4 +1,4 @@
-# Apache-2.0 synthetic validation constraint; not a physical implementation clock.
+# LicenseRef-MITNC-1.0 synthetic validation constraint; not a physical implementation clock.
 create_clock -name model_clk -period 2.000 [get_ports clk_i]
 set_input_delay 0.200 -clock model_clk [get_ports {
   hbm_req_valid_i hbm_req_write_i hbm_req_data_i serdes_tx_valid_i serdes_tx_block_i

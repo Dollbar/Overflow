@@ -1,4 +1,4 @@
-# Apache-2.0. Replace angle-bracket tokens for the integration top. This is not a runnable default SDC.
+# LicenseRef-MITNC-1.0. Replace angle-bracket tokens for the integration top. This is not a runnable default SDC.
 create_clock -name MODEL_CLK -period <LOGICAL_CLOCK_PERIOD_NS> [get_ports <MODEL_CLOCK_PORT>]
 
 set_input_delay  <INPUT_DELAY_NS>  -clock MODEL_CLK [get_ports <MODEL_INPUT_PORTS>]

@@ -1,12 +1,23 @@
 # Overflow AI Accelerator RTL System
 
-Overflow is an open engineering project that connects model-level accelerator requirements to
+Overflow is a source-available engineering project that connects model-level accelerator requirements to
 synthesizable NPU and KDLink RTL. The repository lower boundary is synthesizable RTL; external HBM,
 SerDes, host, and technology behavior is represented by explicitly labeled models and interfaces.
 
 The repository publishes the `1.0.0` source-and-verification baseline at tag `v1.0.0`. Its authoritative
 publication decision and validation boundary are recorded in
 [`docs/releases/ACCEPTANCE.json`](docs/releases/ACCEPTANCE.json).
+
+## License
+
+Overflow uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) for the project files listed in
+[REUSE.toml](REUSE.toml). Eligible users may use, modify, redistribute and sell the work.
+Section 2 excludes Anthropic and the other parties it defines. Redistributors must preserve
+the notices and exclusion.
+
+The imported [UALink sources](verification/UAlink2.0/PUBLICATION.md) remain outside this grant.
+Third-party materials and earlier distributions, including `v1.0.0`, retain their original terms.
+See the [licensing policy](docs/management/licensing.md) for the scope and source of the license.
 
 ## Release Scope
 
@@ -62,7 +73,7 @@ interfaces from proposed product sizing.
 | `docs/` | Architecture, ADR, planning, management, and release records |
 | `config/` | Machine-readable architecture, toolchain, and release configuration |
 | `third_party/` | Dependency inventory; external restricted inputs are never stored here |
-| `LICENSES/` | Owner-approved official license and exception texts |
+| `LICENSES/` | MITNC license text for [REUSE](REUSE.toml) |
 
 Other first-level directories define model, compiler, ISA, runtime, driver, firmware, and deployment
 ownership. Some are specification placeholders and are not represented as completed implementations.

@@ -19,19 +19,22 @@ Use this format:
 Common scopes include `model`, `compiler`, `isa`, `runtime`, `simulator`, `rtl`, `kdlink`,
 `verification`, `docs`, and `ci`.
 
-## Developer Certificate of Origin
+## Contribution terms and sign-off
 
-Overflow uses the [Developer Certificate of Origin 1.1](https://developercertificate.org/). Every external
-contribution commit must contain a `Signed-off-by` trailer using the contributor's real name and a valid
-email address:
+Contributions to [paths covered by MITNC](REUSE.toml) must be authorized for distribution
+under [MITNC-1.0](LICENSE). Identify third-party material and its terms before submission.
+The [UALink import](verification/UAlink2.0/PUBLICATION.md) remains outside this grant.
+Every external contribution commit must contain a `Signed-off-by` trailer using the contributor's
+real name and a valid email address.
 
 ```text
 Signed-off-by: Full Legal Name <email@example.com>
 ```
 
-Create the trailer with `git commit -s`. A sign-off certifies that the contributor has the right to submit
-the contribution under the license applicable to the changed path. Maintainers must not merge commits
-that lack the required sign-off.
+Create the trailer with `git commit -s`. By signing off, you confirm that you have the right to
+submit your contribution under the terms above and agree to its public distribution under those
+terms. Maintainers must not merge commits that lack the required sign-off. The
+[DCO 1.1](https://developercertificate.org/) policy recorded for `v1.0.0` applies to that release.
 
 ## Interfaces and Compatibility
 

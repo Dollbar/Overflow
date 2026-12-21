@@ -3,7 +3,7 @@ asset_id: kd28-sram-fifo-library-v0.2
 version: 0.2
 technology: KD28
 technology_status: repository_synthetic_not_foundry_pdk
-license: Apache-2.0
+license: LicenseRef-MITNC-1.0
 evidence_level: ANALYTICAL
 validation_status: REQUIRES_LOCAL_COMMAND
 validation_commands:
@@ -11,7 +11,7 @@ validation_commands:
   - make sta-kd28
 generation_command: python3 scripts/generate_kd28_sram_library.py
 checksums:
-  Library/models/kd28/sram/macros.yaml: 3eb70ea6e1c8a79a131b9d7ad81fb5aba771ff68eec6eb492ab9fac4bc3caae0
+  Library/models/kd28/sram/macros.yaml: 17880b7a71bbaf6c73767c52da66710efccd9fad2bf62db4d8692c7a6d2288fa
   Library/timing/kd28/sram/profiles.yaml: 505acece92572c66cc352ebff748dd49adbb00054fa1f2135e79c9e4e0e924a1
   Library/models/kd28/sram/rtl/kd28_sram_sp_model.v: 21d1098c7258c07447250cbb78abbb2e9297edcaa99e6acac170057b7c83ef5d
   Library/models/kd28/sram/rtl/kd28_sram_sdp_model.v: d590726a812f9ae7a6f01944e2de78ef2c97f2fc6962c8d90150dc0c4eaab9c2
@@ -23,11 +23,11 @@ checksums:
   Library/models/kd28/fifo/rtl/kd28_async_fifo.v: 67f3372fce3f4a364f4594b96d09fceca27de6e7bf42a15294bd4f3a01447080
   Library/models/kd28/fifo/kd28_fifo.f: 527d8cb3e2c2fea50f621f867cb8fe2c1e986adb208b573ee82f8dddb8993636
   Library/models/kd28/fifo/kd28_fifo_blackboxes.f: 88428ebb448870ca18f395f8e440b5d4731e02c037874d8b4816d778107f9a0c
-  technology/kd28/constraints/kd28_async_fifo_cdc.sdc: e4faa97487bfd5cbd5283bd6fd55b0f47d2463b2289cdf57b3aca9e41c2a161a
+  technology/kd28/constraints/kd28_async_fifo_cdc.sdc: 1668e2e1837b74813d837a0d5b8189540f6276128bee108333054f8244b7f5a7
   specs/interfaces/kd28_sram_fifo.md: c80606c661cf086a5452ddfc536415dbd508c683ae531b3049b1b5bb8817597d
-  Library/timing/kd28/sram/kd28_sram_fast.lib: 4ade5f896ed7250364a6cca5f6d5b4379e55355f46ce549d432a40283d5fe8b2
-  Library/timing/kd28/sram/kd28_sram_typical.lib: 2e9acb8aece58d1012f2c85d1021e11dc9dc14760ff04849e49f351c9e230340
-  Library/timing/kd28/sram/kd28_sram_slow.lib: 4a1624c676bd92c9bbd899ab8c02e286cbdf6015c0f9dee5eb54bab300b78740
+  Library/timing/kd28/sram/kd28_sram_fast.lib: b8f1354456548d68aea599accdf5f2c22fea97c977a5351652a10900babc1561
+  Library/timing/kd28/sram/kd28_sram_typical.lib: 3edabdea6080887493c5cc59cf94b2ba22023b5925df5669afcb066fb93132e6
+  Library/timing/kd28/sram/kd28_sram_slow.lib: 845d084ba5efcd65a71f54a1cdf33d1d59feb612c201f8f577422c9bedd2be71
 permitted_claims:
   - fixed_cell_name_and_port_link
   - portable_synchronous_sram_behavior

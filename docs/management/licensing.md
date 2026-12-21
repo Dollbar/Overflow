@@ -1,45 +1,59 @@
-# Licensing and REUSE Policy
+# Overflow licensing
 
-The recorded copyright holder is `刘键宇`. The owner approved the matrix below, the corresponding official
-texts and path-level metadata are installed, and the `v1.0.0` release records the completed rights,
-attribution, payload, and attestation decisions.
+## Development tree
 
-## Owner-Approved Matrix
+Copyright (c) 2025-2026 刘键宇. Overflow uses the
+[MIT + NO CLAUDE License (MITNC-1.0)](../../LICENSE) for the paths
+listed in [REUSE.toml](../../REUSE.toml).
+The custom SPDX identifier is `LicenseRef-MITNC-1.0`.
 
-| Path class | SPDX expression | Decision record |
-| --- | --- | --- |
-| User-space software, Python, simulator, scripts, verification utilities, and configuration | `Apache-2.0` | Owner approved on 2026-08-31 |
-| RTL, SystemVerilog testbenches, VIP, hardware models, Liberty, SDC, and hardware specifications | `Apache-2.0 WITH SHL-2.1` | Owner approved on 2026-08-31 |
-| General prose documentation | `CC-BY-4.0` | Owner approved on 2026-08-31 |
-| Future Linux kernel driver code | `GPL-2.0-only` | Owner approved on 2026-08-31 |
-| Kimi-K3 weights and third-party proprietary collateral | Not redistributed | Remain excluded |
+The license permits eligible users to use, modify, redistribute and sell the work. Section 2
+withholds rights from Anthropic and the other parties it defines. Copies and substantial portions
+must carry the copyright notice, permission notice and exclusion. The exclusion also applies to
+redistribution, sublicensing and derivative works. The full text governs.
 
-The SPDX identifier for Solderpad 2.1 is the exception expression `Apache-2.0 WITH SHL-2.1`, not
-`Solderpad-2.1`. `REUSE.toml` assigns `Copyright 2025-2026 刘键宇` and the approved expression to every
-covered path. Later matching annotations override the repository default for documentation, hardware, and
-the driver subtree.
+This is a source-available license. The exclusion conflicts with section 5 of the
+[Open Source Definition](https://opensource.org/osd). The letters NC mean “No Claude”.
 
-## Official Text Provenance
+| Material | Applicable terms |
+| --- | --- |
+| Overflow software, configuration, tools and verification utilities | MITNC-1.0 |
+| Overflow RTL, verification IP, behavioral models, synthetic timing views and specifications | MITNC-1.0 |
+| Overflow documentation and examples | MITNC-1.0 |
+| Third-party software, model weights, datasets, and vendor or foundry collateral | Respective upstream terms |
 
-The four unmodified texts are from SPDX License List `v3.28.0`:
+The imported `rtl/UAlink2.0/`, `simulator/UAlink2.0/` and `verification/UAlink2.0/` trees
+remain outside this grant. Their [publication record](../../verification/UAlink2.0/PUBLICATION.md)
+states that no license was assigned on import.
+
+Dependencies are listed in
+[the third-party inventory](../../third_party/dependencies.yaml). Keep upstream notices and
+record explicit path exceptions before adding differently licensed material. Kimi-K3 weights
+and restricted vendor collateral are outside the distribution. Any future kernel driver
+requires a separate compatibility review before inclusion.
+
+The [contributor record](../../config/contributors.yaml) records the rights holder and the
+prior assignments. See [CONTRIBUTING.md](../../CONTRIBUTING.md) for new submissions.
+The [release configuration](../../config/release.yaml) tracks the proposed matrix for the
+next publication. The previous release decision covers only the tagged payload.
+
+## License provenance
+
+The template came from [the-shop/mitnc at c60939f](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)
+via HTTPS on 2026-12-21. Following the [upstream instructions](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/README.md),
+only the copyright line was replaced. The root license and the
+[REUSE copy](../../LICENSES/LicenseRef-MITNC-1.0.txt) must remain byte-identical.
 
 | File | SHA-256 |
 | --- | --- |
-| `Apache-2.0.txt` | `1f83bfbb6ab612d244b9619bcf615e54c2e107fc78a05eb6e16bc1ce41fd2f8f` |
-| `SHL-2.1.txt` | `bab79b6677dd5b646559bdd6dd0948f2caf678b4b6eb10290c1a6b72e70e0c34` |
-| `CC-BY-4.0.txt` | `7f38c38147b1b5e3fc5788e34104c965873b60bbf639c52392a85297810ebcbe` |
-| `GPL-2.0-only.txt` | `d29dbcc178acaf8370a7f861f30ae9ebec8e96c0177d2205280a96ae0e0b5d46` |
+| Upstream template | `2090f6c6012b88de074e5c60de0a0fcd54bccae4b6250be747ebe0e90c9dfb71` |
+| Overflow license | `d01479f8245bdab263476eeacb8dcb68aecec529adfee56207c17f6c0b4a7193` |
 
-Source template: `https://github.com/spdx/license-list-data/blob/v3.28.0/text/<SPDX-ID>.txt`.
+## Earlier distributions
 
-The current Git history contains three author identity strings controlled by `刘键宇`. On 2026-08-31, the
-owner also confirmed that the named contributors in `config/contributors.yaml` transferred the relevant
-copyrights in writing to `刘键宇`. The private assignment records are not redistributed. Future external
-contributions use the Developer Certificate of Origin 1.1 and require a `Signed-off-by` trailer on every
-contributed commit, as documented in `CONTRIBUTING.md`.
-
-Run `make release-audit` to inspect the release state and `make release-check` for the strict gate. The
-published release is expected to report zero errors, zero holds, and `RELEASE_GATE_PASS`.
-
-This document records engineering release state and is not legal advice; the rights holder should review
-the final matrix and contributor history before publication.
+Previously distributed copies retain their original terms. For `v1.0.0`, consult the
+[tagged policy](https://github.com/Dollbar/Overflow/blob/v1.0.0/docs/management/licensing.md),
+[path assignments](https://github.com/Dollbar/Overflow/blob/v1.0.0/REUSE.toml) and
+[license texts](https://github.com/Dollbar/Overflow/tree/v1.0.0/LICENSES). That release used
+Apache-2.0 for software, Apache-2.0 WITH SHL-2.1 for hardware, CC-BY-4.0 for documentation
+and GPL-2.0-only for the driver subtree. Those grants remain in place for that release.

@@ -1,7 +1,7 @@
 schema_version: 1
 technology: KD28
 technology_status: repository_synthetic_not_foundry_pdk
-license: Apache-2.0
+license: LicenseRef-MITNC-1.0
 families:
   SP:
     description: one synchronous read_write port

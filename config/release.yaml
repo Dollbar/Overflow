@@ -4,6 +4,7 @@ project:
   name: Overflow
   repository: https://github.com/Dollbar/Overflow
 
+# Historical attestation for the published tag. Its GO applies only to that payload.
 release:
   version: 1.0.0
   candidate: rc.1
@@ -55,17 +56,18 @@ requirements:
     - KDL-004
     - KDL-005
 
+# Licensing for the development tree. The tag retains its original matrix.
 licensing:
-  decision_status: APPROVED
+  decision_status: PROPOSED
   copyright_holder: "刘键宇"
   contributor_rights_status: WRITTEN_ASSIGNMENTS_CONFIRMED_BY_OWNER
   contributor_rights_confirmation: "Named contributors transferred the relevant copyrights in writing to 刘键宇; the three existing Git identities are controlled by 刘键宇."
-  inbound_contribution_policy: DCO-1.1
+  inbound_contribution_policy: MITNC-1.0-with-sign-off
   external_contributor_roster_status: OWNER_CONFIRMED
-  software_spdx_expression: Apache-2.0
-  rtl_spdx_expression: Apache-2.0 WITH SHL-2.1
-  documentation_spdx_expression: CC-BY-4.0
-  driver_spdx_expression: GPL-2.0-only
+  software_spdx_expression: LicenseRef-MITNC-1.0
+  rtl_spdx_expression: LicenseRef-MITNC-1.0
+  documentation_spdx_expression: LicenseRef-MITNC-1.0
+  driver_spdx_expression: LicenseRef-MITNC-1.0
   reuse_metadata: REUSE.toml
 
 gates:

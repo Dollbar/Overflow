@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Validate KD28 macro generation, synthetic profiles, and controlled checksums."""
 
 from __future__ import annotations
