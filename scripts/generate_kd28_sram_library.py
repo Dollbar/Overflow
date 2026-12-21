@@ -329,7 +329,7 @@ def generate_liberty(macros: list[dict], profiles: dict) -> list[Path]:
         hold = float(scenario["hold_ns"])
         delay = float(scenario["clock_to_q_ns"])
         lines = [
-            f"/* Apache-2.0 generated KD28 {scenario_name} synthetic SRAM timing view. */",
+            f"/* LicenseRef-MITNC-1.0 generated KD28 {scenario_name} synthetic SRAM timing view. */",
             f"library (kd28_sram_{scenario_name}) {{",
             "  delay_model : table_lookup;",
             '  time_unit : "1ns";',
@@ -395,7 +395,7 @@ def generate_manifest(liberty_paths: list[Path]) -> None:
         "version: 0.2",
         "technology: KD28",
         "technology_status: repository_synthetic_not_foundry_pdk",
-        "license: Apache-2.0",
+        "license: LicenseRef-MITNC-1.0",
         "evidence_level: ANALYTICAL",
         "validation_status: REQUIRES_LOCAL_COMMAND",
         "validation_commands:",

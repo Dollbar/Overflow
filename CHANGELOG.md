@@ -4,7 +4,11 @@ Significant changes are recorded under Added, Changed, Fixed, Removed, and Secur
 
 ## [Unreleased]
 
-No post-1.0 changes are recorded yet.
+### Changed
+
+- Adopt MIT + NO CLAUDE (MITNC-1.0) for Overflow-authored material in the development tree.
+  Earlier distributions retain their original terms. See the [license](LICENSE) and
+  [scope and provenance](docs/management/licensing.md).
 
 ## [1.0.0] - 2026-09-01
 

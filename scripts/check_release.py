@@ -63,11 +63,11 @@ ATTESTATION_ONLY_FILES = {
     "config/release.yaml",
     "docs/releases/ACCEPTANCE.json",
 }
+PROJECT_LICENSE = "LicenseRef-MITNC-1.0"
+PROJECT_LICENSE_SHA256 = "d01479f8245bdab263476eeacb8dcb68aecec529adfee56207c17f6c0b4a7193"
 REQUIRED_LICENSE_FILES = {
-    "LICENSES/Apache-2.0.txt": "1f83bfbb6ab612d244b9619bcf615e54c2e107fc78a05eb6e16bc1ce41fd2f8f",
-    "LICENSES/CC-BY-4.0.txt": "7f38c38147b1b5e3fc5788e34104c965873b60bbf639c52392a85297810ebcbe",
-    "LICENSES/GPL-2.0-only.txt": "d29dbcc178acaf8370a7f861f30ae9ebec8e96c0177d2205280a96ae0e0b5d46",
-    "LICENSES/SHL-2.1.txt": "bab79b6677dd5b646559bdd6dd0948f2caf678b4b6eb10290c1a6b72e70e0c34",
+    "LICENSE": PROJECT_LICENSE_SHA256,
+    f"LICENSES/{PROJECT_LICENSE}.txt": PROJECT_LICENSE_SHA256,
 }
 
 
@@ -357,6 +357,8 @@ def check_licensing(
     ):
         if not licensing.get(field):
             add(holds, f"license selection is missing: {field}")
+        elif licensing[field] != PROJECT_LICENSE:
+            add(errors, f"license selection disagrees with the project license: {field}")
     if licensing.get("reuse_metadata") != "REUSE.toml" or "REUSE.toml" not in files:
         add(holds, "REUSE path-level copyright and license metadata is missing")
     for relative, expected_hash in REQUIRED_LICENSE_FILES.items():

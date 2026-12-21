@@ -1,4 +1,4 @@
-# Apache-2.0. Run through run_sta_kd28.py; KD28_SRAM_LIBERTY selects the synthetic scenario.
+# LicenseRef-MITNC-1.0. Run through run_sta_kd28.py; KD28_SRAM_LIBERTY selects the synthetic scenario.
 read_liberty $::env(KD28_SRAM_LIBERTY)
 read_verilog Library/models/kd28/sram/rtl/kd28_sram_blackboxes.v
 read_verilog technology/kd28/smoke/kd28_fifo_sdp_sta_top.v

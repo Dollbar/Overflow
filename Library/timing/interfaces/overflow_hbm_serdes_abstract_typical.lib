@@ -1,5 +1,5 @@
 /*
- * Apache-2.0 repository-authored front-end interface timing abstraction.
+ * LicenseRef-MITNC-1.0 repository-authored front-end interface timing abstraction.
  * Values are synthetic STA plumbing assumptions, not process/PVT characterization.
  */
 library (overflow_hbm_serdes_abstract_typical) {

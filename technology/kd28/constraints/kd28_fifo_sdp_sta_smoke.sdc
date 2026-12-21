@@ -1,4 +1,4 @@
-# Apache-2.0 constraints for independent-clock KD28 FIFO storage macro STA smoke checks.
+# LicenseRef-MITNC-1.0 constraints for independent-clock KD28 FIFO storage macro STA smoke checks.
 create_clock -name KD28_FIFO_WRITE_CLK -period 2.000 [get_ports write_clk_i]
 create_clock -name KD28_FIFO_READ_CLK -period 2.600 [get_ports read_clk_i]
 set_clock_groups -asynchronous -group KD28_FIFO_WRITE_CLK -group KD28_FIFO_READ_CLK

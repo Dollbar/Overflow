@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Check that the versioned interface profiles match every Liberty timing arc."""
 
 from __future__ import annotations

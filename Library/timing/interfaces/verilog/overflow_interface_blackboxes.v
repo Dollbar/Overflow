@@ -1,4 +1,4 @@
-/* Apache-2.0 scalar front-end shells matching the abstract Liberty cells. */
+/* LicenseRef-MITNC-1.0 scalar front-end shells matching the abstract Liberty cells. */
 (* blackbox *)
 module OVERFLOW_HBM_PORT_ABSTRACT (
     input  wire CLK,

@@ -1,5 +1,5 @@
 schema_version: 1
-license: Apache-2.0
+license: LicenseRef-MITNC-1.0
 evidence_level: ANALYTICAL
 characterization_status: synthetic_frontend_only
 units:

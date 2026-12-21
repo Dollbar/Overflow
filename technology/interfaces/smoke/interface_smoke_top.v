@@ -1,4 +1,4 @@
-// Apache-2.0 explicit-instance smoke design for the abstract interface cells.
+// LicenseRef-MITNC-1.0 explicit-instance smoke design for the abstract interface cells.
 module interface_smoke_top (
     input  wire clk_i,
     input  wire hbm_req_valid_i,
